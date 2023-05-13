@@ -20,7 +20,8 @@ All pins are in excel sheet in the assemble_simon folder.
 
 This is a small circuit diagram of our project
 
-![Simon Circuit Diagram ](img/diagram.png)
+
+<img width="669" alt="Schematic" src="https://ik.imagekit.io/tlnjt5rshw/simon/images/diagram.png?tr=w-700">
 
 ## Demo
 - [Link to Youtube Video](https://youtu.be/sWAvEqo8YO8)
